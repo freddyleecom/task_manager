@@ -1,13 +1,16 @@
-# Ask user to input the length of the three sides of the triangle.
-x = float(input("Enter the first side\n"))
-y = float(input("Enter the second side\n"))
-z = float(input("Enter the third side\n"))
-# if all sides are equal print Equilateral
-if x==y and y==z:
-    print("Equilateral")
-# if two sides are equal print Isosceles
-elif x==y or y==z or x==z:
-    print("isoceles")
-# if no sides are equal print Scalene
-else:
-    print("scalene")
+import add
+import show
+import delete
+import update
+
+add_task_response =add.add_task("sleep")
+print(add_task_response)
+
+show_tasks_response = show.show_task()
+print(show_tasks_response)
+
+update_task_response = update.update_task("sleep","wake up")
+print(update_task_response)
+
+delete_task_response = delete.delete_task("wake up")
+print(delete_task_response)

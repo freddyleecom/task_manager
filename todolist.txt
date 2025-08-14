@@ -1,0 +1,13 @@
+monday
+tuesday
+wednesday
+thursday
+friday
+saturday
+sunday
+january
+december
+october
+november
+september
+july
